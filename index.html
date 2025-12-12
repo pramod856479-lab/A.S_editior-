@@ -349,21 +349,29 @@
     border-radius: 18px;
     box-shadow: 0 0 35px rgba(255,215,0,0.5);
     border: 3px solid #ffd700;
+    position: relative;
+    text-align: center;
+  }
+  .offer {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffdf00;
+    text-shadow: 0 0 15px #fff;
+    margin: 40px 0 20px 0;
   }
   h2 {
-    text-align: center;
     color: #ffd700;
     text-shadow: 0 0 15px rgba(255,215,0,0.9);
     font-size: 28px;
   }
   input, textarea {
     width: 100%;
-    padding: 14px;
+    padding: 16px;
     margin: 12px 0;
     border: 1px solid #555;
     background: #111;
     color: #ffd700;
-    border-radius: 10px;
+    border-radius: 12px;
     font-size: 16px;
     font-weight: bold;
   }
@@ -387,25 +395,37 @@
   }
   .highlight {
     background: radial-gradient(circle, #ffdf00, #ffd700);
-    padding: 4px 8px;
-    border-radius: 6px;
+    padding: 6px 10px;
+    border-radius: 8px;
     color: #000;
     font-weight: bold;
+    font-size: 18px;
+  }
+  .insta-id {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: #ffd700;
+    font-weight: bold;
+    font-size: 16px;
+    text-shadow: 0 0 10px #fff;
   }
 </style>
 </head>
 <body>
 <div class="container">
+  <div class="insta-id">Instagram: @Ashu_shakya982</div>
+  <div class="offer">BEST OFFER!</div>
   <h2>Order Your Video</h2>
   <input type="text" id="instagram" placeholder="Enter Instagram Username" />
   <textarea id="details" rows="4" placeholder="Describe your video"></textarea>
   <button id="instagramBtn">Send on Instagram</button>
-  <p style="text-align:center; margin-top:12px; font-size:16px;">Price: <span class="highlight">₹20 for 2 Videos</span></p>
+  <p style="margin-top:12px; font-size:18px;">Price: <span class="highlight">₹20 for 2 Videos</span></p>
 </div>
 
 <script>
 document.getElementById('instagramBtn').addEventListener('click', function(){
-  const insta = document.getElementById('instagram').value || 'your_instagram_username';
+  const insta = document.getElementById('instagram').value || 'Ashu_shakya982';
   const details = document.getElementById('details').value || 'Please create 2 videos for me.';
 
   const message = `🔥 Order! 🔥\nInstagram: ${insta}\nDetails: ${details}\n🎬 20 Rupees for 2 Videos`;
